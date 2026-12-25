@@ -15,6 +15,10 @@ A simple to-do app for Android. Say or type a task, and Done sorts it by importa
 
 You can also tap **Not now** and use Done without an account.
 
+## Updates
+
+When there is a new version, Done shows **Update available**. Tap **Update**. Android may ask you to allow Done to install apps the first time.
+
 ## Better voice tasks with Gemini (optional)
 
 Done works with your phone's voice typing. With your own free Gemini API key, it understands your speech better and writes the task for you:
