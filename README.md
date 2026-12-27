@@ -1,6 +1,6 @@
 # Done
 
-A simple to-do app for Android. Say or type a task, and Done sorts it by importance and urgency.
+A simple to-do app for Android. Say or type a task, and Done sorts it by importance and urgency. Routines come back every day or every week, and a small calendar shows when you did them.
 
 ### [⬇️ Download Done](https://github.com/Owais-Ml-Dev/done-app/releases/latest/download/Done.apk)
 
@@ -30,8 +30,9 @@ Done works with your phone's voice typing. With your own free Gemini API key, it
 
 - **Without an account,** your tasks stay on your phone.
 - **With an account,** your email and tasks are stored online with Supabase. Other users can't see them. The person who runs Done can.
-- **If you add a Gemini key,** what you say or type as a task is sent to Google Gemini.
-- **Your API keys, name and photo** stay on your phone.
+- **If you add a Gemini key,** what you say or type as a task is sent to Google Gemini, together with the titles of your open tasks and the names of your groups.
+- **Your API keys** stay on your phone if you have no account. With an account, they are also stored online, encrypted, so that they work on your other phones. Other users can't see them. The person who runs Done could technically read them.
+- **Your name and photo** stay on your phone.
 - **To delete everything online:** open **Profile → ••• → Delete my account**.
 
 ## Help
