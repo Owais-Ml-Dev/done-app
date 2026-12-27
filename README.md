@@ -4,27 +4,55 @@ A simple to-do app for Android. Say or type a task, and Done sorts it by importa
 
 ### [⬇️ Download Done](https://github.com/Owais-Ml-Dev/done-app/releases/latest/download/Done.apk)
 
-<img src="images/tasks.png" width="260" alt="Task list"> <img src="images/dashboard.png" width="260" alt="Dashboard">
+<img src="images/tasks.png" width="240" alt="Tasks page with routine tasks"> <img src="images/dashboard.png" width="240" alt="Dashboard page"> <img src="images/settings.png" width="240" alt="Settings page with Add API key">
+
+## What you can do
+
+- **Say or type a task.** With a Gemini key, you can say several tasks in one go.
+- **Slide a task to the right** to complete it. Tap **Undo** if it was a mistake.
+- **Repeat tasks** every day or every week, and use **Skip today** when you need a break.
+- **Use groups,** such as Home, Work or Bike.
+- **Choose your look:** dark or light, and the text size.
+- **Hold the Done icon** on your home screen to speak or type a task straight away.
 
 ## Install
 
-1. Open this page on your Android phone (Android 8 or newer) and tap **Download Done**.
-2. Open the downloaded file.
-3. If Android asks, allow your browser to install apps, then tap **Install**.
-4. Open Done and tap **Sign up**. You'll get a code by email. Check spam too.
+You need an Android phone with Android 8 or newer.
 
-You can also tap **Not now** and use Done without an account.
+1. Open this page on your phone and tap **Download Done** above.
+2. Open the downloaded file, **Done.apk**. You can find it in your notifications or in the **Downloads** folder.
+3. If Android says that your browser can't install apps, tap **Settings**, allow it, and go back.
+4. Tap **Install**, and then **Open**.
+5. Read the short welcome page and tap **Start**.
+6. Choose how to begin:
+   - **Continue with Google**
+   - **Continue with email:** tap **Sign up** at the bottom, and enter your email and a password. You'll get a code by email. Check spam too.
+   - **Not now:** use Done without an account. Your tasks stay only on this phone.
+
+## Add your Gemini API key (optional, but recommended)
+
+Done also works without a key, using your phone's voice typing. With your own Gemini key, it understands your speech better, and writes and sorts the task for you.
+
+**Get a key**
+
+1. Open [aistudio.google.com/apikey](https://aistudio.google.com/apikey) and log in with your Google account.
+2. Create an API key. Google has a free plan with daily limits.
+3. Copy the key.
+
+**Add it to Done**
+
+1. Open Done and tap the **Settings** icon at the top right.
+2. Under **Gemini API keys**, tap **Add API key**.
+3. Paste the key and tap **Save**.
+4. Go back, tap the microphone and say a task, such as "Water the plants every day".
+
+If the key is shown as **Invalid**, copy the whole key again and add it once more. You can leave **Model selection** on **Automatic**.
+
+**Keep your key private.** Don't send it to anybody or post it online. If somebody else has seen it, delete it in Google AI Studio and create a new one.
 
 ## Updates
 
-When there is a new version, Done shows **Update available**. Tap **Update**. Android may ask you to allow Done to install apps the first time.
-
-## Better voice tasks with Gemini (optional)
-
-Done works with your phone's voice typing. With your own free Gemini API key, it understands your speech better and writes the task for you:
-
-1. Get a key at [aistudio.google.com/apikey](https://aistudio.google.com/apikey).
-2. In Done, open **Settings → Add API key**.
+When there is a new version, Done shows **Update available**. Tap **Update**. Android may ask you to allow Done to install apps the first time. Your tasks stay.
 
 ## Your data
 
