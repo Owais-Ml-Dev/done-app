@@ -22,7 +22,7 @@ You need an Android phone with Android 8 or newer.
 1. Open this page on your phone and tap **Download Done** above.
 2. Open the downloaded file, **Done.apk**. You can find it in your notifications or in the **Downloads** folder.
 3. If Android says that your browser can't install apps, tap **Settings**, allow it, and go back.
-4. Tap **Install**, and then **Open**.
+4. Tap **Install**, and then **Open**. If Google Play Protect asks to scan the app first, tap **Scan app**, wait a few seconds, and then tap **Install**.
 5. Read the short welcome page and tap **Start**.
 6. Choose how to begin:
    - **Continue with Google**
@@ -52,7 +52,7 @@ If the key is shown as **Invalid**, copy the whole key again and add it once mor
 
 ## Updates
 
-When there is a new version, Done shows **Update available**. Tap **Update**. Android may ask you to allow Done to install apps the first time. Your tasks stay.
+When there is a new version, Done shows **Update available**. Tap **Update**. Android may ask you to allow Done to install apps the first time, and Google may ask to scan the new version. Your tasks stay.
 
 ## Your data
 
