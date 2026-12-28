@@ -9,6 +9,7 @@ A simple to-do app for Android. Say or type a task, and Done sorts it by importa
 ## What you can do
 
 - **Say or type a task.** With a Gemini key, you can say several tasks in one go.
+- **Ask for a reminder** in your own words: "Remind me to call Mother at 5 PM". This needs a Gemini key.
 - **Slide a task to the right** to complete it. Tap **Undo** if it was a mistake.
 - **Repeat tasks** every day or every week, and use **Skip today** when you need a break.
 - **Use groups,** such as Home, Work or Bike.
@@ -50,6 +51,16 @@ If the key is shown as **Invalid**, copy the whole key again and add it once mor
 
 **Keep your key private.** Don't send it to anybody or post it online. If somebody else has seen it, delete it in Google AI Studio and create a new one.
 
+## Reminders
+
+Reminders need a Gemini key. Done reminds you only when you ask for it.
+
+1. Say or type a task with "remind me" and a time, such as "Remind me to wash the bike on Sunday at 3 PM".
+2. Check the time, and create the task.
+3. The first time, allow notifications if Android asks.
+
+When the reminder comes, tap **Complete**, or **In 1 hour** to be reminded again.
+
 ## Updates
 
 When there is a new version, Done shows **Update available**. Tap **Update**. Android may ask you to allow Done to install apps the first time, and Google may ask to scan the new version. Your tasks stay.
@@ -65,4 +76,4 @@ When there is a new version, Done shows **Update available**. Tap **Update**. An
 
 ## Help
 
-In Done, open **Profile → Contact us**.
+In Done, open **Profile → Contact us**, or write on the [help page](https://github.com/Owais-Ml-Dev/done-app/issues). You need a GitHub account, and everybody can read what you write there, so leave out private details and API keys.
