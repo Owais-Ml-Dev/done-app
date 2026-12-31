@@ -2,9 +2,9 @@
 
 A simple to-do app for Android. Say or type a task, and Done sorts it by importance and urgency. Routines come back every day or every week, and a small calendar shows when you did them.
 
-### [⬇️ Download Done](https://github.com/Owais-Ml-Dev/done-app/releases/latest/download/Done.apk)
+### [⬇️ Download Done](https://github.com/Owais-AI-ML-Engineer/done-app/releases/latest/download/Done.apk)
 
-<img src="images/tasks.png" width="240" alt="Tasks page with routine tasks"> <img src="images/dashboard.png" width="240" alt="Dashboard page"> <img src="images/settings.png" width="240" alt="Settings page with Add API key">
+<img src="images/tasks.png" width="240" alt="Tasks page with tasks in groups"> <img src="images/dashboard.png" width="240" alt="Dashboard page"> <img src="images/settings.png" width="240" alt="Settings page">
 
 ## What you can do
 
@@ -13,6 +13,9 @@ A simple to-do app for Android. Say or type a task, and Done sorts it by importa
 - **Slide a task to the right** to complete it. Tap **Undo** if it was a mistake.
 - **Repeat tasks** every day or every week, and use **Skip today** when you need a break.
 - **Use groups,** such as Home, Work or Bike.
+- **Speak without internet.** With a Gemini key, Done keeps your recording and makes the task when you are online again.
+- **No doubles.** Done tells you when you already have the same task.
+- **Save a copy** of your tasks as a file, and bring them back later.
 - **Choose your look:** dark or light, and the text size.
 - **Hold the Done icon** on your home screen to speak or type a task straight away.
 
@@ -43,11 +46,11 @@ Done also works without a key, using your phone's voice typing. With your own Ge
 **Add it to Done**
 
 1. Open Done and tap the **Settings** icon at the top right.
-2. Under **Gemini API keys**, tap **Add API key**.
+2. Tap **Gemini API keys**, and then **Add API key**.
 3. Paste the key and tap **Save**.
 4. Go back, tap the microphone and say a task, such as "Water the plants every day".
 
-If the key is shown as **Invalid**, copy the whole key again and add it once more. You can leave **Model selection** on **Automatic**.
+If the key is shown as **Invalid**, copy the whole key again and add it once more. To see how much you use Gemini, open **Settings → Advanced**. You can leave **Model selection** there on **Automatic**.
 
 **Keep your key private.** Don't send it to anybody or post it online. If somebody else has seen it, delete it in Google AI Studio and create a new one.
 
@@ -71,9 +74,11 @@ When there is a new version, Done shows **Update available**. Tap **Update**. An
 - **With an account,** your email and tasks are stored online with Supabase. Other users can't see them. The person who runs Done can.
 - **If you add a Gemini key,** what you say or type as a task is sent to Google Gemini, together with the titles of your open tasks and the names of your groups.
 - **Your API keys** stay on your phone if you have no account. With an account, they are also stored online, encrypted, so that they work on your other phones. Other users can't see them. The person who runs Done could technically read them.
+- **A recording made without internet** waits on your phone until it can be sent.
+- **A saved copy** has your tasks in readable text, but no API keys and no account. Keep the file in a safe place.
 - **Your name and photo** stay on your phone.
 - **To delete everything online:** open **Profile → ••• → Delete my account**.
 
 ## Help
 
-In Done, open **Profile → Contact us**, or write on the [help page](https://github.com/Owais-Ml-Dev/done-app/issues). You need a GitHub account, and everybody can read what you write there, so leave out private details and API keys.
+In Done, open **Profile → Ask for help**, or write on the [help page](https://github.com/Owais-AI-ML-Engineer/done-app/issues). You need a GitHub account, and everybody can read what you write there, so leave out private details and API keys.
