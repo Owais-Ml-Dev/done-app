@@ -14,6 +14,7 @@ A simple to-do app for Android. Say or type a task, and Done sorts it by importa
 - **Repeat tasks** every day or every week, and use **Skip today** when you need a break.
 - **Use groups,** such as Home, Work or Bike.
 - **Speak without internet.** With a Gemini key, Done keeps your recording and makes the task when you are online again.
+- **Find a task:** on the Tasks page, pull the list down and type a word.
 - **No doubles.** Done tells you when you already have the same task.
 - **Save a copy** of your tasks as a file, and bring them back later.
 - **Choose your look:** dark or light, and the text size.
